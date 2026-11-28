@@ -992,5 +992,33 @@
     "first_seen": "2026-11-28T07:28:44.429357+00:00",
     "last_seen": "2026-11-28T07:28:44.429357+00:00",
     "breakout_alerted": false
+  },
+  "gh_1473662941": {
+    "title": "Agenord/crypto-ai-trading-bot",
+    "stars": 214,
+    "first_seen": "2026-11-28T19:53:09.697313+00:00",
+    "last_seen": "2026-11-28T19:53:09.697313+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50680168": {
+    "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+    "stars": 259,
+    "first_seen": "2026-11-28T19:53:09.697313+00:00",
+    "last_seen": "2026-11-28T19:53:09.697313+00:00",
+    "breakout_alerted": false
+  },
+  "lob_3dinjq": {
+    "title": "Atari Homebrew Awards Cancelled",
+    "stars": 25,
+    "first_seen": "2026-11-28T19:53:09.697313+00:00",
+    "last_seen": "2026-11-28T19:53:09.697313+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5112821": {
+    "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
+    "stars": 83,
+    "first_seen": "2026-11-28T19:53:09.697313+00:00",
+    "last_seen": "2026-11-28T19:53:09.697313+00:00",
+    "breakout_alerted": false
   }
 }
