@@ -1020,5 +1020,26 @@
     "first_seen": "2026-11-28T19:53:09.697313+00:00",
     "last_seen": "2026-11-28T19:53:09.697313+00:00",
     "breakout_alerted": false
+  },
+  "gh_1473752097": {
+    "title": "Godwin2000/poe-2-price-checker",
+    "stars": 212,
+    "first_seen": "2026-11-29T07:00:38.195374+00:00",
+    "last_seen": "2026-11-29T07:00:38.195374+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50641990": {
+    "title": "Optimizing Rustc's next trait solver",
+    "stars": 82,
+    "first_seen": "2026-11-29T07:00:38.195374+00:00",
+    "last_seen": "2026-11-29T07:00:38.195374+00:00",
+    "breakout_alerted": false
+  },
+  "lob_xkvuyy": {
+    "title": "Knuth: Moratorium on Bug Reports",
+    "stars": 40,
+    "first_seen": "2026-11-29T07:00:38.195374+00:00",
+    "last_seen": "2026-11-29T07:00:38.195374+00:00",
+    "breakout_alerted": false
   }
 }
