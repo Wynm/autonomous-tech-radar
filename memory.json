@@ -1041,5 +1041,33 @@
     "first_seen": "2026-11-29T07:00:38.195374+00:00",
     "last_seen": "2026-11-29T07:00:38.195374+00:00",
     "breakout_alerted": false
+  },
+  "gh_1473609062": {
+    "title": "Viomh42/a-w-strategies-indicator",
+    "stars": 211,
+    "first_seen": "2026-11-29T20:21:14.693905+00:00",
+    "last_seen": "2026-11-29T20:21:14.693905+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50690685": {
+    "title": "Why I can't sell you a €1 email inbox",
+    "stars": 257,
+    "first_seen": "2026-11-29T20:21:14.693905+00:00",
+    "last_seen": "2026-11-29T20:21:14.693905+00:00",
+    "breakout_alerted": false
+  },
+  "lob_jjotej": {
+    "title": "Post-quantum cryptography is breaking government censors",
+    "stars": 27,
+    "first_seen": "2026-11-29T20:21:14.693905+00:00",
+    "last_seen": "2026-11-29T20:21:14.693905+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5095240": {
+    "title": "On reviewing AI-generated code",
+    "stars": 40,
+    "first_seen": "2026-11-29T20:21:14.693905+00:00",
+    "last_seen": "2026-11-29T20:21:14.693905+00:00",
+    "breakout_alerted": false
   }
 }
