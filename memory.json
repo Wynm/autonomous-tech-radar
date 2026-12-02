@@ -1125,5 +1125,33 @@
     "first_seen": "2026-12-01T01:44:29.806902+00:00",
     "last_seen": "2026-12-01T01:44:29.806902+00:00",
     "breakout_alerted": false
+  },
+  "gh_1477358951": {
+    "title": "marblekilnwork/metamask-sniper-bot",
+    "stars": 378,
+    "first_seen": "2026-12-02T01:59:14.898990+00:00",
+    "last_seen": "2026-12-02T01:59:14.898990+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50718594": {
+    "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+    "stars": 81,
+    "first_seen": "2026-12-02T01:59:14.898990+00:00",
+    "last_seen": "2026-12-02T01:59:14.898990+00:00",
+    "breakout_alerted": false
+  },
+  "lob_5kmyma": {
+    "title": "The Big List of Slop",
+    "stars": 88,
+    "first_seen": "2026-12-02T01:59:14.898990+00:00",
+    "last_seen": "2026-12-02T01:59:14.898990+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5153559": {
+    "title": "What to do when users create multiple accounts to abuse your AI",
+    "stars": 46,
+    "first_seen": "2026-12-02T01:59:14.898990+00:00",
+    "last_seen": "2026-12-02T01:59:14.898990+00:00",
+    "breakout_alerted": false
   }
 }
