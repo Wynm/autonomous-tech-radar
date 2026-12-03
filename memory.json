@@ -1153,5 +1153,40 @@
     "first_seen": "2026-12-02T01:59:14.898990+00:00",
     "last_seen": "2026-12-02T01:59:14.898990+00:00",
     "breakout_alerted": false
+  },
+  "gh_1474610430": {
+    "title": "1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron",
+    "stars": 178,
+    "first_seen": "2026-12-03T06:55:28.113494+00:00",
+    "last_seen": "2026-12-03T06:55:28.113494+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50736464": {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "stars": 661,
+    "first_seen": "2026-12-03T06:55:28.113494+00:00",
+    "last_seen": "2026-12-03T06:55:28.113494+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.04349": {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "stars": 30,
+    "first_seen": "2026-12-03T06:55:28.113494+00:00",
+    "last_seen": "2026-12-03T06:55:28.113494+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ysw16u": {
+    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+    "stars": 116,
+    "first_seen": "2026-12-03T06:55:28.113494+00:00",
+    "last_seen": "2026-12-03T06:55:28.113494+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5153695": {
+    "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+    "stars": 77,
+    "first_seen": "2026-12-03T06:55:28.113494+00:00",
+    "last_seen": "2026-12-03T06:55:28.113494+00:00",
+    "breakout_alerted": false
   }
 }
