@@ -1188,5 +1188,40 @@
     "first_seen": "2026-12-03T06:55:28.113494+00:00",
     "last_seen": "2026-12-03T06:55:28.113494+00:00",
     "breakout_alerted": false
+  },
+  "gh_1473827829": {
+    "title": "adjeiprince2121-ux/weekend-onchain-lottery",
+    "stars": 162,
+    "first_seen": "2026-12-04T07:43:27.256741+00:00",
+    "last_seen": "2026-12-04T07:43:27.256741+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50754860": {
+    "title": "I quit big tech to build with AI",
+    "stars": 467,
+    "first_seen": "2026-12-04T07:43:27.256741+00:00",
+    "last_seen": "2026-12-04T07:43:27.256741+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.05524": {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "stars": 21,
+    "first_seen": "2026-12-04T07:43:27.256741+00:00",
+    "last_seen": "2026-12-04T07:43:27.256741+00:00",
+    "breakout_alerted": false
+  },
+  "lob_hfgpx2": {
+    "title": "Rex is now available to everyone",
+    "stars": 56,
+    "first_seen": "2026-12-04T07:43:27.256741+00:00",
+    "last_seen": "2026-12-04T07:43:27.256741+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5134033": {
+    "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+    "stars": 48,
+    "first_seen": "2026-12-04T07:43:27.256741+00:00",
+    "last_seen": "2026-12-04T07:43:27.256741+00:00",
+    "breakout_alerted": false
   }
 }
