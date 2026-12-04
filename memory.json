@@ -1223,5 +1223,33 @@
     "first_seen": "2026-12-04T07:43:27.256741+00:00",
     "last_seen": "2026-12-04T07:43:27.256741+00:00",
     "breakout_alerted": false
+  },
+  "gh_1477758234": {
+    "title": "gee-fox/geefox",
+    "stars": 175,
+    "first_seen": "2026-12-04T20:39:43.863055+00:00",
+    "last_seen": "2026-12-04T20:39:43.863055+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50762585": {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "stars": 531,
+    "first_seen": "2026-12-04T20:39:43.863055+00:00",
+    "last_seen": "2026-12-04T20:39:43.863055+00:00",
+    "breakout_alerted": false
+  },
+  "lob_kr9sku": {
+    "title": "An OS with no threads - The Actor Model",
+    "stars": 24,
+    "first_seen": "2026-12-04T20:39:43.863055+00:00",
+    "last_seen": "2026-12-04T20:39:43.863055+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5185286": {
+    "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+    "stars": 50,
+    "first_seen": "2026-12-04T20:39:43.863055+00:00",
+    "last_seen": "2026-12-04T20:39:43.863055+00:00",
+    "breakout_alerted": false
   }
 }
