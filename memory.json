@@ -1272,5 +1272,40 @@
     "first_seen": "2026-12-05T07:20:51.805544+00:00",
     "last_seen": "2026-12-05T07:20:51.805544+00:00",
     "breakout_alerted": false
+  },
+  "gh_1484599603": {
+    "title": "mogons/post-quantum-cryptography-rs",
+    "stars": 62,
+    "first_seen": "2026-12-05T20:17:42.758654+00:00",
+    "last_seen": "2026-12-05T20:17:42.758654+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1484351621": {
+    "title": "NeutronManagerTempo/crypto-portfolio-tracker",
+    "stars": 177,
+    "first_seen": "2026-12-05T20:17:42.758654+00:00",
+    "last_seen": "2026-12-05T20:17:42.758654+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50775641": {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "stars": 474,
+    "first_seen": "2026-12-05T20:17:42.758654+00:00",
+    "last_seen": "2026-12-05T20:17:42.758654+00:00",
+    "breakout_alerted": false
+  },
+  "lob_zr7ndo": {
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "stars": 51,
+    "first_seen": "2026-12-05T20:17:42.758654+00:00",
+    "last_seen": "2026-12-05T20:17:42.758654+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5160772": {
+    "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+    "stars": 100,
+    "first_seen": "2026-12-05T20:17:42.758654+00:00",
+    "last_seen": "2026-12-05T20:17:42.758654+00:00",
+    "breakout_alerted": false
   }
 }
