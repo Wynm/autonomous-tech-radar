@@ -1251,5 +1251,26 @@
     "first_seen": "2026-12-04T20:39:43.863055+00:00",
     "last_seen": "2026-12-04T20:39:43.863055+00:00",
     "breakout_alerted": false
+  },
+  "gh_1484351618": {
+    "title": "ObsidianPacker/crypto-grid-bot",
+    "stars": 170,
+    "first_seen": "2026-12-05T07:20:51.805544+00:00",
+    "last_seen": "2026-12-05T07:20:51.805544+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50768834": {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "stars": 472,
+    "first_seen": "2026-12-05T07:20:51.805544+00:00",
+    "last_seen": "2026-12-05T07:20:51.805544+00:00",
+    "breakout_alerted": false
+  },
+  "lob_xibh7v": {
+    "title": "Post-Quantum GitHub SSH",
+    "stars": 68,
+    "first_seen": "2026-12-05T07:20:51.805544+00:00",
+    "last_seen": "2026-12-05T07:20:51.805544+00:00",
+    "breakout_alerted": false
   }
 }
