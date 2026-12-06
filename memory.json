@@ -1328,5 +1328,33 @@
     "first_seen": "2026-12-06T07:07:29.637472+00:00",
     "last_seen": "2026-12-06T07:07:29.637472+00:00",
     "breakout_alerted": false
+  },
+  "gh_1481288161": {
+    "title": "Andreafisher39/ibm-spss-win",
+    "stars": 140,
+    "first_seen": "2026-12-06T20:18:30.387288+00:00",
+    "last_seen": "2026-12-06T20:18:30.387288+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50783703": {
+    "title": "LLM UI Smells and How to Avoid Them",
+    "stars": 448,
+    "first_seen": "2026-12-06T20:18:30.387288+00:00",
+    "last_seen": "2026-12-06T20:18:30.387288+00:00",
+    "breakout_alerted": false
+  },
+  "lob_k23mxz": {
+    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+    "stars": 15,
+    "first_seen": "2026-12-06T20:18:30.387288+00:00",
+    "last_seen": "2026-12-06T20:18:30.387288+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5192715": {
+    "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+    "stars": 68,
+    "first_seen": "2026-12-06T20:18:30.387288+00:00",
+    "last_seen": "2026-12-06T20:18:30.387288+00:00",
+    "breakout_alerted": false
   }
 }
