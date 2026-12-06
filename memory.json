@@ -1307,5 +1307,26 @@
     "first_seen": "2026-12-05T20:17:42.758654+00:00",
     "last_seen": "2026-12-05T20:17:42.758654+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482780800": {
+    "title": "snowsmallfast/worden-telechart-2026",
+    "stars": 93,
+    "first_seen": "2026-12-06T07:07:29.637472+00:00",
+    "last_seen": "2026-12-06T07:07:29.637472+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50780836": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "stars": 146,
+    "first_seen": "2026-12-06T07:07:29.637472+00:00",
+    "last_seen": "2026-12-06T07:07:29.637472+00:00",
+    "breakout_alerted": false
+  },
+  "lob_iczq80": {
+    "title": "Minisign 2 is here",
+    "stars": 36,
+    "first_seen": "2026-12-06T07:07:29.637472+00:00",
+    "last_seen": "2026-12-06T07:07:29.637472+00:00",
+    "breakout_alerted": false
   }
 }
