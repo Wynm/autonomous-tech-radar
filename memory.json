@@ -1356,5 +1356,40 @@
     "first_seen": "2026-12-06T20:18:30.387288+00:00",
     "last_seen": "2026-12-06T20:18:30.387288+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482738240": {
+    "title": "bennettdivya/bitsgap-pro",
+    "stars": 178,
+    "first_seen": "2026-12-07T07:44:02.498328+00:00",
+    "last_seen": "2026-12-07T07:44:02.498328+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50790598": {
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "stars": 119,
+    "first_seen": "2026-12-07T07:44:02.498328+00:00",
+    "last_seen": "2026-12-07T07:44:02.498328+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.04464": {
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "stars": 33,
+    "first_seen": "2026-12-07T07:44:02.498328+00:00",
+    "last_seen": "2026-12-07T07:44:02.498328+00:00",
+    "breakout_alerted": false
+  },
+  "lob_cljmxt": {
+    "title": "The Last Human Release of SQLite",
+    "stars": 48,
+    "first_seen": "2026-12-07T07:44:02.498328+00:00",
+    "last_seen": "2026-12-07T07:44:02.498328+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5176728": {
+    "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+    "stars": 40,
+    "first_seen": "2026-12-07T07:44:02.498328+00:00",
+    "last_seen": "2026-12-07T07:44:02.498328+00:00",
+    "breakout_alerted": false
   }
 }
