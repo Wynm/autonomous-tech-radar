@@ -1391,5 +1391,26 @@
     "first_seen": "2026-12-07T07:44:02.498328+00:00",
     "last_seen": "2026-12-07T07:44:02.498328+00:00",
     "breakout_alerted": false
+  },
+  "hn_50796504": {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "stars": 168,
+    "first_seen": "2026-12-08T01:46:55.523784+00:00",
+    "last_seen": "2026-12-08T01:46:55.523784+00:00",
+    "breakout_alerted": false
+  },
+  "lob_zvdlk0": {
+    "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+    "stars": 47,
+    "first_seen": "2026-12-08T01:46:55.523784+00:00",
+    "last_seen": "2026-12-08T01:46:55.523784+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5190773": {
+    "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+    "stars": 91,
+    "first_seen": "2026-12-08T01:46:55.523784+00:00",
+    "last_seen": "2026-12-08T01:46:55.523784+00:00",
+    "breakout_alerted": false
   }
 }
