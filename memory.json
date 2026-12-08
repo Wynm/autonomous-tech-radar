@@ -1412,5 +1412,33 @@
     "first_seen": "2026-12-08T01:46:55.523784+00:00",
     "last_seen": "2026-12-08T01:46:55.523784+00:00",
     "breakout_alerted": false
+  },
+  "gh_1486672586": {
+    "title": "seleniumdbt/hyperliquid-trading-bot",
+    "stars": 95,
+    "first_seen": "2026-12-08T18:02:36.035948+00:00",
+    "last_seen": "2026-12-08T18:02:36.035948+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50809429": {
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "stars": 108,
+    "first_seen": "2026-12-08T18:02:36.035948+00:00",
+    "last_seen": "2026-12-08T18:02:36.035948+00:00",
+    "breakout_alerted": false
+  },
+  "lob_7v6byd": {
+    "title": "Gödel’s letter to von Neumann (1956)",
+    "stars": 34,
+    "first_seen": "2026-12-08T18:02:36.035948+00:00",
+    "last_seen": "2026-12-08T18:02:36.035948+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5211477": {
+    "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+    "stars": 87,
+    "first_seen": "2026-12-08T18:02:36.035948+00:00",
+    "last_seen": "2026-12-08T18:02:36.035948+00:00",
+    "breakout_alerted": false
   }
 }
