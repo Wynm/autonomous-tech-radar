@@ -1440,5 +1440,33 @@
     "first_seen": "2026-12-08T18:02:36.035948+00:00",
     "last_seen": "2026-12-08T18:02:36.035948+00:00",
     "breakout_alerted": false
+  },
+  "gh_1488328168": {
+    "title": "narirysu1971/tallyforge",
+    "stars": 119,
+    "first_seen": "2026-12-09T10:57:38.157502+00:00",
+    "last_seen": "2026-12-09T10:57:38.157502+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50813672": {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "stars": 357,
+    "first_seen": "2026-12-09T10:57:38.157502+00:00",
+    "last_seen": "2026-12-09T10:57:38.157502+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.09310": {
+    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+    "stars": 35,
+    "first_seen": "2026-12-09T10:57:38.157502+00:00",
+    "last_seen": "2026-12-09T10:57:38.157502+00:00",
+    "breakout_alerted": false
+  },
+  "lob_xtgdzi": {
+    "title": "Making rustc faster with TPDE",
+    "stars": 32,
+    "first_seen": "2026-12-09T10:57:38.157502+00:00",
+    "last_seen": "2026-12-09T10:57:38.157502+00:00",
+    "breakout_alerted": false
   }
 }
