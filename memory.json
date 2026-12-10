@@ -1496,5 +1496,33 @@
     "first_seen": "2026-12-10T02:49:28.251143+00:00",
     "last_seen": "2026-12-10T02:49:28.251143+00:00",
     "breakout_alerted": false
+  },
+  "gh_1490501084": {
+    "title": "51bodila/quant-trading-math",
+    "stars": 2999,
+    "first_seen": "2026-12-10T22:22:00.291175+00:00",
+    "last_seen": "2026-12-10T22:22:00.291175+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50842707": {
+    "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+    "stars": 300,
+    "first_seen": "2026-12-10T22:22:00.291175+00:00",
+    "last_seen": "2026-12-10T22:22:00.291175+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ezlwzo": {
+    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+    "stars": 53,
+    "first_seen": "2026-12-10T22:22:00.291175+00:00",
+    "last_seen": "2026-12-10T22:22:00.291175+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5230058": {
+    "title": "The 36 Stratagems: Beyond the Final Page",
+    "stars": 93,
+    "first_seen": "2026-12-10T22:22:00.291175+00:00",
+    "last_seen": "2026-12-10T22:22:00.291175+00:00",
+    "breakout_alerted": false
   }
 }
