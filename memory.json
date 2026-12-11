@@ -1524,5 +1524,33 @@
     "first_seen": "2026-12-10T22:22:00.291175+00:00",
     "last_seen": "2026-12-10T22:22:00.291175+00:00",
     "breakout_alerted": false
+  },
+  "hn_50852005": {
+    "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+    "stars": 752,
+    "first_seen": "2026-12-11T14:47:18.266537+00:00",
+    "last_seen": "2026-12-11T14:47:18.266537+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.16694": {
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "stars": 21,
+    "first_seen": "2026-12-11T14:47:18.266537+00:00",
+    "last_seen": "2026-12-11T14:47:18.266537+00:00",
+    "breakout_alerted": false
+  },
+  "lob_w2b0wx": {
+    "title": "1.111B Class .xyz domains",
+    "stars": 20,
+    "first_seen": "2026-12-11T14:47:18.266537+00:00",
+    "last_seen": "2026-12-11T14:47:18.266537+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5206200": {
+    "title": "You don't have to want to be a developer to build something anymore 🛠️",
+    "stars": 44,
+    "first_seen": "2026-12-11T14:47:18.266537+00:00",
+    "last_seen": "2026-12-11T14:47:18.266537+00:00",
+    "breakout_alerted": false
   }
 }
