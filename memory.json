@@ -1552,5 +1552,26 @@
     "first_seen": "2026-12-11T14:47:18.266537+00:00",
     "last_seen": "2026-12-11T14:47:18.266537+00:00",
     "breakout_alerted": false
+  },
+  "hn_50860741": {
+    "title": "TensorFlow Enters Maintenance Mode",
+    "stars": 111,
+    "first_seen": "2026-12-12T09:20:56.442069+00:00",
+    "last_seen": "2026-12-12T09:20:56.442069+00:00",
+    "breakout_alerted": false
+  },
+  "lob_dghvwf": {
+    "title": "jank is being renamed to ClojureNative",
+    "stars": 101,
+    "first_seen": "2026-12-12T09:20:56.442069+00:00",
+    "last_seen": "2026-12-12T09:20:56.442069+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5234801": {
+    "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+    "stars": 105,
+    "first_seen": "2026-12-12T09:20:56.442069+00:00",
+    "last_seen": "2026-12-12T09:20:56.442069+00:00",
+    "breakout_alerted": false
   }
 }
