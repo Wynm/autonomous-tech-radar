@@ -1608,5 +1608,47 @@
     "first_seen": "2026-12-13T04:15:27.076527+00:00",
     "last_seen": "2026-12-13T04:15:27.076527+00:00",
     "breakout_alerted": false
+  },
+  "gh_1490463932": {
+    "title": "OwariKunai/ai-clipping-generator",
+    "stars": 57,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1492927714": {
+    "title": "blsssdsavip/ai-trading-desk",
+    "stars": 92,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50879862": {
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "stars": 175,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.17132": {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "stars": 23,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
+  },
+  "lob_fo3c2p": {
+    "title": "And now we are Rust",
+    "stars": 49,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5233223": {
+    "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+    "stars": 59,
+    "first_seen": "2026-12-13T21:16:43.384194+00:00",
+    "last_seen": "2026-12-13T21:16:43.384194+00:00",
+    "breakout_alerted": false
   }
 }
