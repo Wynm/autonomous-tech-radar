@@ -1573,5 +1573,40 @@
     "first_seen": "2026-12-12T09:20:56.442069+00:00",
     "last_seen": "2026-12-12T09:20:56.442069+00:00",
     "breakout_alerted": false
+  },
+  "gh_1493205784": {
+    "title": "51bodila/awesome-chatgpt-trading",
+    "stars": 885,
+    "first_seen": "2026-12-13T04:15:27.076527+00:00",
+    "last_seen": "2026-12-13T04:15:27.076527+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50870672": {
+    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "stars": 239,
+    "first_seen": "2026-12-13T04:15:27.076527+00:00",
+    "last_seen": "2026-12-13T04:15:27.076527+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2611.38678": {
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "stars": 27,
+    "first_seen": "2026-12-13T04:15:27.076527+00:00",
+    "last_seen": "2026-12-13T04:15:27.076527+00:00",
+    "breakout_alerted": false
+  },
+  "lob_6cvngk": {
+    "title": "We can do better than realloc",
+    "stars": 17,
+    "first_seen": "2026-12-13T04:15:27.076527+00:00",
+    "last_seen": "2026-12-13T04:15:27.076527+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5207716": {
+    "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+    "stars": 110,
+    "first_seen": "2026-12-13T04:15:27.076527+00:00",
+    "last_seen": "2026-12-13T04:15:27.076527+00:00",
+    "breakout_alerted": false
   }
 }
