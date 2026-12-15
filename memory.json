@@ -1685,5 +1685,40 @@
     "first_seen": "2026-12-14T13:44:27.439226+00:00",
     "last_seen": "2026-12-14T13:44:27.439226+00:00",
     "breakout_alerted": false
+  },
+  "gh_1491738306": {
+    "title": "Ramesh1Bafna/quant-trading-bot",
+    "stars": 223,
+    "first_seen": "2026-12-15T13:49:48.482341+00:00",
+    "last_seen": "2026-12-15T13:49:48.482341+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50893169": {
+    "title": "Gemini Agent",
+    "stars": 580,
+    "first_seen": "2026-12-15T13:49:48.482341+00:00",
+    "last_seen": "2026-12-15T13:49:48.482341+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.22942": {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "stars": 21,
+    "first_seen": "2026-12-15T13:49:48.482341+00:00",
+    "last_seen": "2026-12-15T13:49:48.482341+00:00",
+    "breakout_alerted": false
+  },
+  "lob_3dxee8": {
+    "title": "Go Contributions in the LLM Era",
+    "stars": 64,
+    "first_seen": "2026-12-15T13:49:48.482341+00:00",
+    "last_seen": "2026-12-15T13:49:48.482341+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5261657": {
+    "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+    "stars": 92,
+    "first_seen": "2026-12-15T13:49:48.482341+00:00",
+    "last_seen": "2026-12-15T13:49:48.482341+00:00",
+    "breakout_alerted": false
   }
 }
