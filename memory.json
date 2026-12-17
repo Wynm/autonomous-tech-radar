@@ -1846,5 +1846,47 @@
     "first_seen": "2026-12-17T12:48:13.346354+00:00",
     "last_seen": "2026-12-17T12:48:13.346354+00:00",
     "breakout_alerted": false
+  },
+  "gh_1500243975": {
+    "title": "Jingran96/jr-agent",
+    "stars": 67,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498328987": {
+    "title": "LieutenantSteeple/algo-trade-automation-bot",
+    "stars": 72,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50939439": {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "stars": 193,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.25636": {
+    "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "stars": 22,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
+  },
+  "lob_bkiyn5": {
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "stars": 50,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5256371": {
+    "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+    "stars": 88,
+    "first_seen": "2026-12-17T21:57:06.660938+00:00",
+    "last_seen": "2026-12-17T21:57:06.660938+00:00",
+    "breakout_alerted": false
   }
 }
