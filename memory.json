@@ -1916,5 +1916,26 @@
     "first_seen": "2026-12-18T04:58:29.048217+00:00",
     "last_seen": "2026-12-18T04:58:29.048217+00:00",
     "breakout_alerted": false
+  },
+  "hn_50948647": {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "stars": 133,
+    "first_seen": "2026-12-18T12:27:17.745990+00:00",
+    "last_seen": "2026-12-18T12:27:17.745990+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.23279": {
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "stars": 202,
+    "first_seen": "2026-12-18T12:27:17.745990+00:00",
+    "last_seen": "2026-12-18T12:27:17.745990+00:00",
+    "breakout_alerted": false
+  },
+  "lob_xqvw36": {
+    "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+    "stars": 17,
+    "first_seen": "2026-12-18T12:27:17.745990+00:00",
+    "last_seen": "2026-12-18T12:27:17.745990+00:00",
+    "breakout_alerted": false
   }
 }
