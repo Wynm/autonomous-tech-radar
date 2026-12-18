@@ -1888,5 +1888,33 @@
     "first_seen": "2026-12-17T21:57:06.660938+00:00",
     "last_seen": "2026-12-17T21:57:06.660938+00:00",
     "breakout_alerted": false
+  },
+  "hn_50931799": {
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "stars": 151,
+    "first_seen": "2026-12-18T04:58:29.048217+00:00",
+    "last_seen": "2026-12-18T04:58:29.048217+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.27404": {
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "stars": 25,
+    "first_seen": "2026-12-18T04:58:29.048217+00:00",
+    "last_seen": "2026-12-18T04:58:29.048217+00:00",
+    "breakout_alerted": false
+  },
+  "lob_356p4z": {
+    "title": "Former VirtualBox Developers Looking At Creating A Fork",
+    "stars": 38,
+    "first_seen": "2026-12-18T04:58:29.048217+00:00",
+    "last_seen": "2026-12-18T04:58:29.048217+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5288180": {
+    "title": "The Third Cup: Less Is More",
+    "stars": 97,
+    "first_seen": "2026-12-18T04:58:29.048217+00:00",
+    "last_seen": "2026-12-18T04:58:29.048217+00:00",
+    "breakout_alerted": false
   }
 }
