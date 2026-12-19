@@ -1951,5 +1951,26 @@
     "first_seen": "2026-12-18T21:49:08.066306+00:00",
     "last_seen": "2026-12-18T21:49:08.066306+00:00",
     "breakout_alerted": false
+  },
+  "hn_50960304": {
+    "title": "Expanding our safeguards on AI research",
+    "stars": 178,
+    "first_seen": "2026-12-19T04:51:43.117293+00:00",
+    "last_seen": "2026-12-19T04:51:43.117293+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.25628": {
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "stars": 37,
+    "first_seen": "2026-12-19T04:51:43.117293+00:00",
+    "last_seen": "2026-12-19T04:51:43.117293+00:00",
+    "breakout_alerted": false
+  },
+  "lob_22yiyc": {
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "stars": 24,
+    "first_seen": "2026-12-19T04:51:43.117293+00:00",
+    "last_seen": "2026-12-19T04:51:43.117293+00:00",
+    "breakout_alerted": false
   }
 }
