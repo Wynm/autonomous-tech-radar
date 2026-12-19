@@ -2014,5 +2014,19 @@
     "first_seen": "2026-12-19T16:53:08.068181+00:00",
     "last_seen": "2026-12-19T16:53:08.068181+00:00",
     "breakout_alerted": false
+  },
+  "hn_50967147": {
+    "title": "Google releases an open-source tool that reduces coding agent token usage",
+    "stars": 80,
+    "first_seen": "2026-12-19T21:07:47.274272+00:00",
+    "last_seen": "2026-12-19T21:07:47.274272+00:00",
+    "breakout_alerted": false
+  },
+  "lob_pxroda": {
+    "title": "Are we over Electron yet?",
+    "stars": 9,
+    "first_seen": "2026-12-19T21:07:47.274272+00:00",
+    "last_seen": "2026-12-19T21:07:47.274272+00:00",
+    "breakout_alerted": false
   }
 }
