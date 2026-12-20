@@ -2077,5 +2077,26 @@
     "first_seen": "2026-12-20T17:08:52.767396+00:00",
     "last_seen": "2026-12-20T17:08:52.767396+00:00",
     "breakout_alerted": false
+  },
+  "gh_1503588403": {
+    "title": "Naton1/printer",
+    "stars": 57,
+    "first_seen": "2026-12-20T21:24:25.560069+00:00",
+    "last_seen": "2026-12-20T21:24:25.560069+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50978800": {
+    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+    "stars": 138,
+    "first_seen": "2026-12-20T21:24:25.560069+00:00",
+    "last_seen": "2026-12-20T21:24:25.560069+00:00",
+    "breakout_alerted": false
+  },
+  "lob_bqr7fk": {
+    "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+    "stars": 26,
+    "first_seen": "2026-12-20T21:24:25.560069+00:00",
+    "last_seen": "2026-12-20T21:24:25.560069+00:00",
+    "breakout_alerted": false
   }
 }
