@@ -2028,5 +2028,19 @@
     "first_seen": "2026-12-19T21:07:47.274272+00:00",
     "last_seen": "2026-12-19T21:07:47.274272+00:00",
     "breakout_alerted": false
+  },
+  "hn_50971112": {
+    "title": "Don't pay Claude API rates",
+    "stars": 567,
+    "first_seen": "2026-12-20T04:40:48.391582+00:00",
+    "last_seen": "2026-12-20T04:40:48.391582+00:00",
+    "breakout_alerted": false
+  },
+  "lob_3miz8j": {
+    "title": "Nitrokey is now  FIDO Level 2 certified",
+    "stars": 12,
+    "first_seen": "2026-12-20T04:40:48.391582+00:00",
+    "last_seen": "2026-12-20T04:40:48.391582+00:00",
+    "breakout_alerted": false
   }
 }
