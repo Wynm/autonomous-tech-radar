@@ -2042,5 +2042,26 @@
     "first_seen": "2026-12-20T04:40:48.391582+00:00",
     "last_seen": "2026-12-20T04:40:48.391582+00:00",
     "breakout_alerted": false
+  },
+  "hn_50974454": {
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "stars": 212,
+    "first_seen": "2026-12-20T11:55:42.777303+00:00",
+    "last_seen": "2026-12-20T11:55:42.777303+00:00",
+    "breakout_alerted": false
+  },
+  "lob_r0swnt": {
+    "title": "Adobe Must Die",
+    "stars": 33,
+    "first_seen": "2026-12-20T11:55:42.777303+00:00",
+    "last_seen": "2026-12-20T11:55:42.777303+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5296922": {
+    "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+    "stars": 42,
+    "first_seen": "2026-12-20T11:55:42.777303+00:00",
+    "last_seen": "2026-12-20T11:55:42.777303+00:00",
+    "breakout_alerted": false
   }
 }
