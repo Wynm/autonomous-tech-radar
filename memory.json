@@ -2063,5 +2063,19 @@
     "first_seen": "2026-12-20T11:55:42.777303+00:00",
     "last_seen": "2026-12-20T11:55:42.777303+00:00",
     "breakout_alerted": false
+  },
+  "hn_50929628": {
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "stars": 128,
+    "first_seen": "2026-12-20T17:08:52.767396+00:00",
+    "last_seen": "2026-12-20T17:08:52.767396+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ehd2d8": {
+    "title": "The idea was so cool, I just had to try it",
+    "stars": 20,
+    "first_seen": "2026-12-20T17:08:52.767396+00:00",
+    "last_seen": "2026-12-20T17:08:52.767396+00:00",
+    "breakout_alerted": false
   }
 }
