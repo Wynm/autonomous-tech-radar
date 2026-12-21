@@ -2098,5 +2098,19 @@
     "first_seen": "2026-12-20T21:24:25.560069+00:00",
     "last_seen": "2026-12-20T21:24:25.560069+00:00",
     "breakout_alerted": false
+  },
+  "hn_50983657": {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "stars": 371,
+    "first_seen": "2026-12-21T05:10:19.734792+00:00",
+    "last_seen": "2026-12-21T05:10:19.734792+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ahbqfs": {
+    "title": "We have protobuf at home",
+    "stars": 20,
+    "first_seen": "2026-12-21T05:10:19.734792+00:00",
+    "last_seen": "2026-12-21T05:10:19.734792+00:00",
+    "breakout_alerted": false
   }
 }
