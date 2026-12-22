@@ -2112,5 +2112,33 @@
     "first_seen": "2026-12-21T05:10:19.734792+00:00",
     "last_seen": "2026-12-21T05:10:19.734792+00:00",
     "breakout_alerted": false
+  },
+  "hn_50996047": {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "stars": 313,
+    "first_seen": "2026-12-22T00:21:00.935148+00:00",
+    "last_seen": "2026-12-22T00:21:00.935148+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.19990": {
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "stars": 53,
+    "first_seen": "2026-12-22T00:21:00.935148+00:00",
+    "last_seen": "2026-12-22T00:21:00.935148+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ptiq4n": {
+    "title": "I want to write good documentation, how do I become a better technical writer?",
+    "stars": 72,
+    "first_seen": "2026-12-22T00:21:00.935148+00:00",
+    "last_seen": "2026-12-22T00:21:00.935148+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5314049": {
+    "title": "Can you prove why your AI declined a customer?",
+    "stars": 111,
+    "first_seen": "2026-12-22T00:21:00.935148+00:00",
+    "last_seen": "2026-12-22T00:21:00.935148+00:00",
+    "breakout_alerted": false
   }
 }
