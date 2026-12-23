@@ -2203,5 +2203,33 @@
     "first_seen": "2026-12-23T05:45:22.346604+00:00",
     "last_seen": "2026-12-23T05:45:22.346604+00:00",
     "breakout_alerted": false
+  },
+  "hn_51020354": {
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "stars": 222,
+    "first_seen": "2026-12-23T13:31:47.289770+00:00",
+    "last_seen": "2026-12-23T13:31:47.289770+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.36271": {
+    "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+    "stars": 25,
+    "first_seen": "2026-12-23T13:31:47.289770+00:00",
+    "last_seen": "2026-12-23T13:31:47.289770+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ykqvgb": {
+    "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+    "stars": 41,
+    "first_seen": "2026-12-23T13:31:47.289770+00:00",
+    "last_seen": "2026-12-23T13:31:47.289770+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5328394": {
+    "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+    "stars": 87,
+    "first_seen": "2026-12-23T13:31:47.289770+00:00",
+    "last_seen": "2026-12-23T13:31:47.289770+00:00",
+    "breakout_alerted": false
   }
 }
