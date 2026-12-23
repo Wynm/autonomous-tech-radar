@@ -2189,5 +2189,19 @@
     "first_seen": "2026-12-22T22:55:07.979799+00:00",
     "last_seen": "2026-12-22T22:55:07.979799+00:00",
     "breakout_alerted": false
+  },
+  "hn_51016411": {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "stars": 319,
+    "first_seen": "2026-12-23T05:45:22.346604+00:00",
+    "last_seen": "2026-12-23T05:45:22.346604+00:00",
+    "breakout_alerted": false
+  },
+  "lob_azcrgi": {
+    "title": "AI in programming languages theory: a position paper",
+    "stars": 45,
+    "first_seen": "2026-12-23T05:45:22.346604+00:00",
+    "last_seen": "2026-12-23T05:45:22.346604+00:00",
+    "breakout_alerted": false
   }
 }
