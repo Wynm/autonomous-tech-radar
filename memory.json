@@ -2231,5 +2231,33 @@
     "first_seen": "2026-12-23T13:31:47.289770+00:00",
     "last_seen": "2026-12-23T13:31:47.289770+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507866316": {
+    "title": "Isabellaalekseev/reworkd",
+    "stars": 65,
+    "first_seen": "2026-12-23T22:46:53.680990+00:00",
+    "last_seen": "2026-12-23T22:46:53.680990+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51026332": {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "stars": 283,
+    "first_seen": "2026-12-23T22:46:53.680990+00:00",
+    "last_seen": "2026-12-23T22:46:53.680990+00:00",
+    "breakout_alerted": false
+  },
+  "lob_92kjv2": {
+    "title": "What the hell happened to SkyMall's IP addresses?",
+    "stars": 36,
+    "first_seen": "2026-12-23T22:46:53.680990+00:00",
+    "last_seen": "2026-12-23T22:46:53.680990+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5302440": {
+    "title": "Execution Is Cheap Now. Attention Isn't.",
+    "stars": 76,
+    "first_seen": "2026-12-23T22:46:53.680990+00:00",
+    "last_seen": "2026-12-23T22:46:53.680990+00:00",
+    "breakout_alerted": false
   }
 }
