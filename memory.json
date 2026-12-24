@@ -2322,5 +2322,33 @@
     "first_seen": "2026-12-24T13:38:57.599008+00:00",
     "last_seen": "2026-12-24T13:38:57.599008+00:00",
     "breakout_alerted": false
+  },
+  "hn_51042083": {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "stars": 366,
+    "first_seen": "2026-12-24T22:42:08.387305+00:00",
+    "last_seen": "2026-12-24T22:42:08.387305+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.32044": {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "stars": 61,
+    "first_seen": "2026-12-24T22:42:08.387305+00:00",
+    "last_seen": "2026-12-24T22:42:08.387305+00:00",
+    "breakout_alerted": false
+  },
+  "lob_rnxsrv": {
+    "title": "Happy Holidays to you and all of your folks",
+    "stars": 83,
+    "first_seen": "2026-12-24T22:42:08.387305+00:00",
+    "last_seen": "2026-12-24T22:42:08.387305+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5325494": {
+    "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+    "stars": 62,
+    "first_seen": "2026-12-24T22:42:08.387305+00:00",
+    "last_seen": "2026-12-24T22:42:08.387305+00:00",
+    "breakout_alerted": false
   }
 }
