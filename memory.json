@@ -2294,5 +2294,33 @@
     "first_seen": "2026-12-24T05:48:30.903209+00:00",
     "last_seen": "2026-12-24T05:48:30.903209+00:00",
     "breakout_alerted": false
+  },
+  "hn_51036170": {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "stars": 279,
+    "first_seen": "2026-12-24T13:38:57.599008+00:00",
+    "last_seen": "2026-12-24T13:38:57.599008+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39766": {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "stars": 78,
+    "first_seen": "2026-12-24T13:38:57.599008+00:00",
+    "last_seen": "2026-12-24T13:38:57.599008+00:00",
+    "breakout_alerted": false
+  },
+  "lob_s0q0jc": {
+    "title": "Futhark 1.0 released",
+    "stars": 19,
+    "first_seen": "2026-12-24T13:38:57.599008+00:00",
+    "last_seen": "2026-12-24T13:38:57.599008+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5337664": {
+    "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+    "stars": 82,
+    "first_seen": "2026-12-24T13:38:57.599008+00:00",
+    "last_seen": "2026-12-24T13:38:57.599008+00:00",
+    "breakout_alerted": false
   }
 }
