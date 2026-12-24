@@ -2259,5 +2259,40 @@
     "first_seen": "2026-12-23T22:46:53.680990+00:00",
     "last_seen": "2026-12-23T22:46:53.680990+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507875496": {
+    "title": "Andrea-ellis1991/llamaindex",
+    "stars": 100,
+    "first_seen": "2026-12-24T05:48:30.903209+00:00",
+    "last_seen": "2026-12-24T05:48:30.903209+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51022963": {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "stars": 315,
+    "first_seen": "2026-12-24T05:48:30.903209+00:00",
+    "last_seen": "2026-12-24T05:48:30.903209+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39625": {
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "stars": 24,
+    "first_seen": "2026-12-24T05:48:30.903209+00:00",
+    "last_seen": "2026-12-24T05:48:30.903209+00:00",
+    "breakout_alerted": false
+  },
+  "lob_s1pwtn": {
+    "title": "The Shellvetica Font Operating System",
+    "stars": 68,
+    "first_seen": "2026-12-24T05:48:30.903209+00:00",
+    "last_seen": "2026-12-24T05:48:30.903209+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5315522": {
+    "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+    "stars": 57,
+    "first_seen": "2026-12-24T05:48:30.903209+00:00",
+    "last_seen": "2026-12-24T05:48:30.903209+00:00",
+    "breakout_alerted": false
   }
 }
