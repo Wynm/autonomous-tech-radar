@@ -2378,5 +2378,26 @@
     "first_seen": "2026-12-25T05:38:55.205790+00:00",
     "last_seen": "2026-12-25T05:38:55.205790+00:00",
     "breakout_alerted": false
+  },
+  "hn_51046440": {
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "stars": 937,
+    "first_seen": "2026-12-25T13:29:40.937169+00:00",
+    "last_seen": "2026-12-25T13:29:40.937169+00:00",
+    "breakout_alerted": false
+  },
+  "lob_tb7z1m": {
+    "title": "I Got an E-Ink Keychain Thing",
+    "stars": 40,
+    "first_seen": "2026-12-25T13:29:40.937169+00:00",
+    "last_seen": "2026-12-25T13:29:40.937169+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5353164": {
+    "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+    "stars": 67,
+    "first_seen": "2026-12-25T13:29:40.937169+00:00",
+    "last_seen": "2026-12-25T13:29:40.937169+00:00",
+    "breakout_alerted": false
   }
 }
