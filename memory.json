@@ -2476,5 +2476,26 @@
     "first_seen": "2026-12-26T12:48:01.495360+00:00",
     "last_seen": "2026-12-26T12:48:01.495360+00:00",
     "breakout_alerted": false
+  },
+  "hn_51062875": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "stars": 569,
+    "first_seen": "2026-12-26T21:38:12.728743+00:00",
+    "last_seen": "2026-12-26T21:38:12.728743+00:00",
+    "breakout_alerted": false
+  },
+  "lob_12fja2": {
+    "title": "Publishing Git repos with a static site generator",
+    "stars": 42,
+    "first_seen": "2026-12-26T21:38:12.728743+00:00",
+    "last_seen": "2026-12-26T21:38:12.728743+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5345774": {
+    "title": "Three Years of Trust in an Imperfect Human–AI Working Relationship",
+    "stars": 71,
+    "first_seen": "2026-12-26T21:38:12.728743+00:00",
+    "last_seen": "2026-12-26T21:38:12.728743+00:00",
+    "breakout_alerted": false
   }
 }
