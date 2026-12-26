@@ -2462,5 +2462,19 @@
     "first_seen": "2026-12-26T05:34:02.161056+00:00",
     "last_seen": "2026-12-26T05:34:02.161056+00:00",
     "breakout_alerted": false
+  },
+  "hn_51058031": {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "stars": 88,
+    "first_seen": "2026-12-26T12:48:01.495360+00:00",
+    "last_seen": "2026-12-26T12:48:01.495360+00:00",
+    "breakout_alerted": false
+  },
+  "lob_dxvhd8": {
+    "title": "Freenet 1.0",
+    "stars": 19,
+    "first_seen": "2026-12-26T12:48:01.495360+00:00",
+    "last_seen": "2026-12-26T12:48:01.495360+00:00",
+    "breakout_alerted": false
   }
 }
