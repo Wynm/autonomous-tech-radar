@@ -2434,5 +2434,33 @@
     "first_seen": "2026-12-25T22:42:30.237935+00:00",
     "last_seen": "2026-12-25T22:42:30.237935+00:00",
     "breakout_alerted": false
+  },
+  "gh_1506464702": {
+    "title": "momoq/open-hardware-bom",
+    "stars": 51,
+    "first_seen": "2026-12-26T05:34:02.161056+00:00",
+    "last_seen": "2026-12-26T05:34:02.161056+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51052363": {
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "stars": 150,
+    "first_seen": "2026-12-26T05:34:02.161056+00:00",
+    "last_seen": "2026-12-26T05:34:02.161056+00:00",
+    "breakout_alerted": false
+  },
+  "lob_bbzmrx": {
+    "title": "My vibe-coded Go WiFi supplicant gets me online",
+    "stars": 27,
+    "first_seen": "2026-12-26T05:34:02.161056+00:00",
+    "last_seen": "2026-12-26T05:34:02.161056+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5325484": {
+    "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+    "stars": 79,
+    "first_seen": "2026-12-26T05:34:02.161056+00:00",
+    "last_seen": "2026-12-26T05:34:02.161056+00:00",
+    "breakout_alerted": false
   }
 }
