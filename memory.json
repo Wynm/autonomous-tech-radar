@@ -2518,5 +2518,26 @@
     "first_seen": "2026-12-27T12:58:51.464699+00:00",
     "last_seen": "2026-12-27T12:58:51.464699+00:00",
     "breakout_alerted": false
+  },
+  "hn_51073598": {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "stars": 305,
+    "first_seen": "2026-12-27T22:02:58.049055+00:00",
+    "last_seen": "2026-12-27T22:02:58.049055+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ztcmo5": {
+    "title": "\"Goodbye, World!\" A funeral for coding",
+    "stars": 42,
+    "first_seen": "2026-12-27T22:02:58.049055+00:00",
+    "last_seen": "2026-12-27T22:02:58.049055+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5329643": {
+    "title": "The Third Cup: My Build Passed, My First Video Didn't",
+    "stars": 75,
+    "first_seen": "2026-12-27T22:02:58.049055+00:00",
+    "last_seen": "2026-12-27T22:02:58.049055+00:00",
+    "breakout_alerted": false
   }
 }
