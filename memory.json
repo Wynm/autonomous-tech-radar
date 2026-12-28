@@ -2539,5 +2539,33 @@
     "first_seen": "2026-12-27T22:02:58.049055+00:00",
     "last_seen": "2026-12-27T22:02:58.049055+00:00",
     "breakout_alerted": false
+  },
+  "hn_51079804": {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "stars": 83,
+    "first_seen": "2026-12-28T05:53:55.715646+00:00",
+    "last_seen": "2026-12-28T05:53:55.715646+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.34357": {
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "stars": 33,
+    "first_seen": "2026-12-28T05:53:55.715646+00:00",
+    "last_seen": "2026-12-28T05:53:55.715646+00:00",
+    "breakout_alerted": false
+  },
+  "lob_yjn8p0": {
+    "title": "Windows 3.1 source code leaked",
+    "stars": 35,
+    "first_seen": "2026-12-28T05:53:55.715646+00:00",
+    "last_seen": "2026-12-28T05:53:55.715646+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5384180": {
+    "title": "The Startup Café Weekly ☕ Edition 3, the holiday table",
+    "stars": 67,
+    "first_seen": "2026-12-28T05:53:55.715646+00:00",
+    "last_seen": "2026-12-28T05:53:55.715646+00:00",
+    "breakout_alerted": false
   }
 }
