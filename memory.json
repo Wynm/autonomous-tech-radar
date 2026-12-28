@@ -2567,5 +2567,47 @@
     "first_seen": "2026-12-28T05:53:55.715646+00:00",
     "last_seen": "2026-12-28T05:53:55.715646+00:00",
     "breakout_alerted": false
+  },
+  "gh_1513987284": {
+    "title": "ShogunCenter/qoder-cn-api-proxy-free",
+    "stars": 50,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1512276147": {
+    "title": "KrisWuli006/ecommerce-product-image-skill",
+    "stars": 100,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51086663": {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "stars": 238,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.37610": {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "stars": 30,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
+  },
+  "lob_tkka8h": {
+    "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+    "stars": 42,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5385349": {
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "stars": 88,
+    "first_seen": "2026-12-28T16:12:33.352318+00:00",
+    "last_seen": "2026-12-28T16:12:33.352318+00:00",
+    "breakout_alerted": false
   }
 }
