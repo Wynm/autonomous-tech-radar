@@ -2609,5 +2609,26 @@
     "first_seen": "2026-12-28T16:12:33.352318+00:00",
     "last_seen": "2026-12-28T16:12:33.352318+00:00",
     "breakout_alerted": false
+  },
+  "hn_51093501": {
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "stars": 598,
+    "first_seen": "2026-12-29T01:43:02.968477+00:00",
+    "last_seen": "2026-12-29T01:43:02.968477+00:00",
+    "breakout_alerted": false
+  },
+  "lob_fltubv": {
+    "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+    "stars": 30,
+    "first_seen": "2026-12-29T01:43:02.968477+00:00",
+    "last_seen": "2026-12-29T01:43:02.968477+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5333073": {
+    "title": "How Much AI Does a Toaster Actually Need?",
+    "stars": 96,
+    "first_seen": "2026-12-29T01:43:02.968477+00:00",
+    "last_seen": "2026-12-29T01:43:02.968477+00:00",
+    "breakout_alerted": false
   }
 }
