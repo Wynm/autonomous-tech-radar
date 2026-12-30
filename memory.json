@@ -2700,5 +2700,26 @@
     "first_seen": "2026-12-30T05:56:16.713840+00:00",
     "last_seen": "2026-12-30T05:56:16.713840+00:00",
     "breakout_alerted": false
+  },
+  "hn_51102137": {
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "stars": 152,
+    "first_seen": "2026-12-30T14:00:24.765897+00:00",
+    "last_seen": "2026-12-30T14:00:24.765897+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.43893": {
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "stars": 30,
+    "first_seen": "2026-12-30T14:00:24.765897+00:00",
+    "last_seen": "2026-12-30T14:00:24.765897+00:00",
+    "breakout_alerted": false
+  },
+  "lob_ldpnxo": {
+    "title": "glibc local privilege escalation bug",
+    "stars": 40,
+    "first_seen": "2026-12-30T14:00:24.765897+00:00",
+    "last_seen": "2026-12-30T14:00:24.765897+00:00",
+    "breakout_alerted": false
   }
 }
