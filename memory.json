@@ -2721,5 +2721,33 @@
     "first_seen": "2026-12-30T14:00:24.765897+00:00",
     "last_seen": "2026-12-30T14:00:24.765897+00:00",
     "breakout_alerted": false
+  },
+  "gh_1518362044": {
+    "title": "QazSmartVision-AI/PalmSDK-Windows-Linux",
+    "stars": 50,
+    "first_seen": "2026-12-30T23:28:48.911472+00:00",
+    "last_seen": "2026-12-30T23:28:48.911472+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51120999": {
+    "title": "Ladybird is now available for Windows",
+    "stars": 816,
+    "first_seen": "2026-12-30T23:28:48.911472+00:00",
+    "last_seen": "2026-12-30T23:28:48.911472+00:00",
+    "breakout_alerted": false
+  },
+  "lob_iylyjo": {
+    "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+    "stars": 82,
+    "first_seen": "2026-12-30T23:28:48.911472+00:00",
+    "last_seen": "2026-12-30T23:28:48.911472+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5386115": {
+    "title": "Trying to Get Hired While AI Writes the Code?",
+    "stars": 45,
+    "first_seen": "2026-12-30T23:28:48.911472+00:00",
+    "last_seen": "2026-12-30T23:28:48.911472+00:00",
+    "breakout_alerted": false
   }
 }
