@@ -2798,5 +2798,26 @@
     "first_seen": "2026-12-31T14:18:22.057075+00:00",
     "last_seen": "2026-12-31T14:18:22.057075+00:00",
     "breakout_alerted": false
+  },
+  "hn_51133672": {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "stars": 1240,
+    "first_seen": "2026-12-31T23:23:31.117341+00:00",
+    "last_seen": "2026-12-31T23:23:31.117341+00:00",
+    "breakout_alerted": false
+  },
+  "lob_xgv2np": {
+    "title": "I send HTML email, and you probably should, too",
+    "stars": 31,
+    "first_seen": "2026-12-31T23:23:31.117341+00:00",
+    "last_seen": "2026-12-31T23:23:31.117341+00:00",
+    "breakout_alerted": false
+  },
+  "devto_5425819": {
+    "title": "Open source got me 0 contributors. Going private got me 130 users",
+    "stars": 78,
+    "first_seen": "2026-12-31T23:23:31.117341+00:00",
+    "last_seen": "2026-12-31T23:23:31.117341+00:00",
+    "breakout_alerted": false
   }
 }
