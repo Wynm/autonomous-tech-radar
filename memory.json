@@ -2840,5 +2840,26 @@
     "first_seen": "2027-01-01T06:26:16.045010+00:00",
     "last_seen": "2027-01-01T06:26:16.045010+00:00",
     "breakout_alerted": false
+  },
+  "hn_51146184": {
+    "title": "localhost has automatic subdomains",
+    "stars": 690,
+    "first_seen": "2027-01-01T19:42:54.372843+00:00",
+    "last_seen": "2027-01-01T19:42:54.372843+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.51119": {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "stars": 20,
+    "first_seen": "2027-01-01T19:42:54.372843+00:00",
+    "last_seen": "2027-01-01T19:42:54.372843+00:00",
+    "breakout_alerted": false
+  },
+  "lob_zremyf": {
+    "title": "What are you doing this weekend?",
+    "stars": 10,
+    "first_seen": "2027-01-01T19:42:54.372843+00:00",
+    "last_seen": "2027-01-01T19:42:54.372843+00:00",
+    "breakout_alerted": false
   }
 }
