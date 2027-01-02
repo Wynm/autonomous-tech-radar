@@ -2882,5 +2882,26 @@
     "first_seen": "2027-01-02T05:48:16.228148+00:00",
     "last_seen": "2027-01-02T05:48:16.228148+00:00",
     "breakout_alerted": false
+  },
+  "hn_51154827": {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "stars": 323,
+    "first_seen": "2027-01-02T13:26:42.975280+00:00",
+    "last_seen": "2027-01-02T13:26:42.975280+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39189": {
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "stars": 51,
+    "first_seen": "2027-01-02T13:26:42.975280+00:00",
+    "last_seen": "2027-01-02T13:26:42.975280+00:00",
+    "breakout_alerted": false
+  },
+  "lob_g72n30": {
+    "title": "Blood language: More sweat and tears than proper benchmarking",
+    "stars": 23,
+    "first_seen": "2027-01-02T13:26:42.975280+00:00",
+    "last_seen": "2027-01-02T13:26:42.975280+00:00",
+    "breakout_alerted": false
   }
 }
