@@ -2861,5 +2861,26 @@
     "first_seen": "2027-01-01T19:42:54.372843+00:00",
     "last_seen": "2027-01-01T19:42:54.372843+00:00",
     "breakout_alerted": false
+  },
+  "hn_51147014": {
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "stars": 430,
+    "first_seen": "2027-01-02T05:48:16.228148+00:00",
+    "last_seen": "2027-01-02T05:48:16.228148+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.49973": {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "stars": 28,
+    "first_seen": "2027-01-02T05:48:16.228148+00:00",
+    "last_seen": "2027-01-02T05:48:16.228148+00:00",
+    "breakout_alerted": false
+  },
+  "lob_y8xygr": {
+    "title": "Agents Don’t Hallucinate",
+    "stars": 64,
+    "first_seen": "2027-01-02T05:48:16.228148+00:00",
+    "last_seen": "2027-01-02T05:48:16.228148+00:00",
+    "breakout_alerted": false
   }
 }
